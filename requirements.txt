@@ -1,3 +1,4 @@
-FastAPI: 0.136.3
-Uvicorn: 0.52.1
+
+fastapi==0.136.3
+uvicorn==0.52.1
 Python: 3.13
